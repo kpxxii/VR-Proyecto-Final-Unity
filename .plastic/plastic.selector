@@ -1,0 +1,3 @@
+repository "FINAL proyecto/FINAL proyecto@4674243297718@cloud"
+  path "/"
+    smartbranch "/main"
